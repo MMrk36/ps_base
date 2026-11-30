@@ -8,8 +8,8 @@
       "name": "PS Core",
       "repository": "MMrk36/ps_core",
       "submodulePath": "ps_core",
-      "status": "development",
-      "installable": false,
+      "status": "preview",
+      "installable": true,
       "releases": [
         {
           "version": "0.1.1",
@@ -41,8 +41,8 @@
       "name": "PS Database",
       "repository": "MMrk36/ps_database",
       "submodulePath": "ps_database",
-      "status": "development",
-      "installable": false,
+      "status": "preview",
+      "installable": true,
       "releases": [
         {
           "version": "0.1.1",
@@ -69,10 +69,6 @@
           {
             "pattern": "sql/**",
             "policy": "preserve"
-          },
-          {
-            "pattern": "adapters/**",
-            "policy": "preserve"
           }
         ]
       }
@@ -82,8 +78,8 @@
       "name": "PS Characters",
       "repository": "MMrk36/ps_characters",
       "submodulePath": "ps_characters",
-      "status": "development",
-      "installable": false,
+      "status": "preview",
+      "installable": true,
       "releases": [
         {
           "version": "0.1.2",
@@ -111,10 +107,6 @@
           {
             "pattern": "sql/**",
             "policy": "preserve"
-          },
-          {
-            "pattern": "adapters/**",
-            "policy": "preserve"
           }
         ]
       }
@@ -124,8 +116,8 @@
       "name": "PS Inventory",
       "repository": "MMrk36/ps_inventory",
       "submodulePath": "ps_inventory",
-      "status": "development",
-      "installable": false,
+      "status": "preview",
+      "installable": true,
       "releases": [
         {
           "version": "0.1.1",
@@ -148,14 +140,6 @@
           {
             "pattern": "config/**",
             "policy": "preserve"
-          },
-          {
-            "pattern": "adapters/**",
-            "policy": "preserve"
-          },
-          {
-            "pattern": "integrations/**",
-            "policy": "preserve"
           }
         ]
       }
@@ -165,8 +149,8 @@
       "name": "PS Permissions",
       "repository": "MMrk36/ps_permissions",
       "submodulePath": "ps_permissions",
-      "status": "development",
-      "installable": false,
+      "status": "preview",
+      "installable": true,
       "releases": [
         {
           "version": "0.1.1",
@@ -189,10 +173,6 @@
           {
             "pattern": "config/**",
             "policy": "preserve"
-          },
-          {
-            "pattern": "adapters/**",
-            "policy": "preserve"
           }
         ]
       }
@@ -202,8 +182,8 @@
       "name": "PS Notifications",
       "repository": "MMrk36/ps_notifications",
       "submodulePath": "ps_notifications",
-      "status": "development",
-      "installable": false,
+      "status": "preview",
+      "installable": true,
       "releases": [
         {
           "version": "0.1.1",
@@ -225,10 +205,6 @@
         "rules": [
           {
             "pattern": "config/**",
-            "policy": "preserve"
-          },
-          {
-            "pattern": "adapters/**",
             "policy": "preserve"
           }
         ]
